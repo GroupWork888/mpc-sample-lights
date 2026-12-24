@@ -48,4 +48,10 @@ When finished, save your work and turn off Developer Mode and Remote Screen if y
 
 Browse the [Swift app](Mac/), [C helpers](Device/) and [offline tests](Tests/). See [Building and testing](BUILDING.md) for the development tools and USB mirroring details.
 
+## License
+
+The MPC Sample Lights code and documentation, including version 0.3.6, are available under the [MIT License](LICENSE).
+
+The rendered MPC panel, app icon, screenshot and demo GIF are separate from the code license. Their respective owners retain the rights to the artwork and trademarks.
+
 MPC Sample Lights is an independent project. It is not affiliated with or endorsed by Akai Professional or inMusic.
