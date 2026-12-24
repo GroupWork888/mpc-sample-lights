@@ -1,6 +1,8 @@
 # MPC Sample Lights
 
-Show your Akai MPC Sample on your Mac as you play. The virtual MPC mirrors the sampler screen, pad colors, button lights, knobs and slider. Capture the window in OBS for a tutorial, livestream or beat-making video.
+**Live hardware mirroring for the Akai MPC Sample on macOS.**
+
+Connect your physical MPC Sample by USB and watch its screen, pad colors, button lights, knobs and slider follow your hands in real time. Capture the transparent Lights window in OBS for tutorials, livestreams and beat-making videos.
 
 **[Download MPC Sample Lights 0.3.6 for Mac](https://github.com/GroupWork888/mpc-sample-lights/releases/download/v0.3.6/MPC-Sample-Lights-0.3.6.dmg)** · [Release notes](https://github.com/GroupWork888/mpc-sample-lights/releases/tag/v0.3.6)
 
@@ -13,7 +15,7 @@ Apple silicon · macOS 15.2 or later · Signed with Developer ID and notarized b
 
 ## Before you start
 
-Use one MPC Sample connected directly to your Mac with a USB data cable. Lights requires the stock Akai sampler on firmware **1.4.0.8**. Modified sampler software and other firmware versions are unverified and may fail the compatibility check.
+You need a physical MPC Sample. Connect it directly to your Mac with a USB data cable. Lights requires the stock Akai sampler on firmware **1.4.0.8**. Modified sampler software and other firmware versions are unverified and may fail the compatibility check.
 
 Open the DMG, drag **MPC Sample Lights** into **Applications**, eject the disk image and open the app. Lights starts when you open it. You can leave it closed for regular MPC sessions.
 
@@ -42,4 +44,8 @@ If you lose the connection, check the cable, return to the sampler page and retr
 
 When finished, save your work and turn off Developer Mode and Remote Screen if you no longer need them. To remove the Mac app, quit Lights and move it from Applications to the Trash.
 
-This is an independent project. This repository contains the user guide and preview images. The Mac app is distributed through [Releases](https://github.com/GroupWork888/mpc-sample-lights/releases).
+## Build from source
+
+The Swift app and C helpers are open source. See [Building and testing](BUILDING.md) for the development tools, offline tests and USB mirroring details.
+
+MPC Sample Lights is an independent project. It is not affiliated with or endorsed by Akai Professional or inMusic.

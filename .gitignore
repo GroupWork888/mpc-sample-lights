@@ -1,0 +1,12 @@
+.DS_Store
+*.app/
+*.log
+*.dmg
+*.so
+*.tar
+*.key
+*.p12
+.env
+*.blend*
+__pycache__/
+out/
