@@ -2,7 +2,7 @@
 
 Show your Akai MPC Sample on your Mac as you play. The virtual MPC mirrors the sampler screen, pad colors, button lights, knobs and slider. Capture the window in OBS for a tutorial, livestream or beat-making video.
 
-**[Download MPC Sample Lights 0.3.4 for Mac](https://github.com/GroupWork888/mpc-sample-lights/releases/download/v0.3.4/MPC-Sample-Lights-0.3.4.dmg)** · [Release notes](https://github.com/GroupWork888/mpc-sample-lights/releases/tag/v0.3.4)
+**[Download MPC Sample Lights 0.3.5 for Mac](https://github.com/GroupWork888/mpc-sample-lights/releases/download/v0.3.5/MPC-Sample-Lights-0.3.5.dmg)** · [Release notes](https://github.com/GroupWork888/mpc-sample-lights/releases/tag/v0.3.5)
 
 Apple silicon · macOS 15.2 or later · Signed with Developer ID and notarized by Apple
 
