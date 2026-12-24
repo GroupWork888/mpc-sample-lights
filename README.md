@@ -46,6 +46,6 @@ When finished, save your work and turn off Developer Mode and Remote Screen if y
 
 ## Build from source
 
-The Swift app and C helpers are open source. See [Building and testing](BUILDING.md) for the development tools, offline tests and USB mirroring details.
+Browse the [Swift app](Mac/), [C helpers](Device/) and [offline tests](Tests/). See [Building and testing](BUILDING.md) for the development tools and USB mirroring details.
 
 MPC Sample Lights is an independent project. It is not affiliated with or endorsed by Akai Professional or inMusic.
