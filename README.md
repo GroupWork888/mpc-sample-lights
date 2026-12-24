@@ -6,6 +6,11 @@ Show your Akai MPC Sample on your Mac as you play. The virtual MPC mirrors the s
 
 Apple silicon · macOS 15.2 or later · Signed with Developer ID and notarized by Apple
 
+<p align="center">
+  <a href="assets/mpc-sample-lights.png"><img src="assets/mpc-sample-lights.png" width="47%" alt="MPC Sample Lights showing sequence A03 at 128 BPM and all 16 pads lit green"></a>
+  <a href="assets/mpc-sample-lights.gif"><img src="assets/mpc-sample-lights.gif" width="47%" alt="Live demo of pad hits, knob turns and slider movements as the MPC waveform changes"></a>
+</p>
+
 ## Before you start
 
 Use one MPC Sample connected directly to your Mac with a USB data cable. Lights requires the stock Akai sampler on firmware **1.4.0.8**. Modified sampler software and other firmware versions are unverified and may fail the compatibility check.
@@ -37,4 +42,4 @@ If you lose the connection, check the cable, return to the sampler page and retr
 
 When finished, save your work and turn off Developer Mode and Remote Screen if you no longer need them. To remove the Mac app, quit Lights and move it from Applications to the Trash.
 
-This is an independent project. This repository contains the user guide. The Mac app is distributed through [Releases](https://github.com/GroupWork888/mpc-sample-lights/releases).
+This is an independent project. This repository contains the user guide and preview images. The Mac app is distributed through [Releases](https://github.com/GroupWork888/mpc-sample-lights/releases).
